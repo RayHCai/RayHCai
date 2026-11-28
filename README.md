@@ -9,7 +9,7 @@
   . . : : - - = = + + * * # # % % @ @ % % # # * * + + = = - - : : . .
 ```
 
-CS @ UT Austin. Graph infra & DB @ Cloudflare, AWS. Bagpiper.
+CS @ UT Austin. SWE Intern @ Stripe, Cloudflare, AWS. Bagpiper.
 
 **Building**
 
